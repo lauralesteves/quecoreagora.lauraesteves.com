@@ -13,6 +13,7 @@ interface Translations {
   displayTitle: string;
   footerTagline: string;
   footerText: string;
+  footerAt: string;
   footerName: string;
   lauraUrl: string;
   escrevidaUrl: string;
@@ -35,6 +36,7 @@ const pt: Translations = {
   displayTitle: 'Que cor é agora?',
   footerTagline: 'Mais um site de extrema utilidade pública',
   footerText: 'Feito com ❤️ e ☕️ por',
+  footerAt: 'na',
   footerName: 'Laura Esteves',
   lauraUrl: 'https://lauraesteves.com',
   escrevidaUrl: 'https://escrevida.com',
@@ -61,6 +63,7 @@ const en: Translations = {
   displayTitle: 'What color is it now?',
   footerTagline: 'Yet another site of extreme public utility',
   footerText: 'Made with ❤️ and ☕️ by',
+  footerAt: 'at',
   footerName: 'Laura Esteves',
   lauraUrl: 'https://lauraesteves.com/en',
   escrevidaUrl: 'https://escrevida.com/en/',
@@ -87,6 +90,7 @@ const es: Translations = {
   displayTitle: '¿Qué color es ahora?',
   footerTagline: 'Otro sitio más de extrema utilidad pública',
   footerText: 'Hecho con ❤️ y ☕️ por',
+  footerAt: 'en',
   footerName: 'Laura Esteves',
   lauraUrl: 'https://lauraesteves.com/es',
   escrevidaUrl: 'https://escrevida.com/en/',
